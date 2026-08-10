@@ -1,0 +1,4 @@
+interface:
+  display_name: "MCP Smoke Test"
+  short_description: "Verify MCP setup with observable evidence."
+  default_prompt: "Use $mcp-smoke-test to verify this MCP server."

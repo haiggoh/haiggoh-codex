@@ -1,0 +1,27 @@
+{
+  "name": "haiggoh-codex",
+  "version": "0.1.0",
+  "description": "Codex-native skills for measured changes, MCP verification, and safe local offload.",
+  "author": {
+    "name": "Heiko Brantsch",
+    "url": "https://github.com/haiggoh"
+  },
+  "homepage": "https://github.com/haiggoh/haiggoh-codex",
+  "repository": "https://github.com/haiggoh/haiggoh-codex",
+  "license": "MIT",
+  "keywords": ["codex", "skills", "mcp", "local", "workflow"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Haiggoh Codex",
+    "shortDescription": "Measured workflows and safe local offload.",
+    "longDescription": "Codex-native skills for transparent changes, evidence-based MCP checks, and bounded local-model delegation.",
+    "developerName": "Heiko Brantsch",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "defaultPrompt": [
+      "Use agent hygiene to plan this change safely.",
+      "Smoke-test this MCP server with evidence.",
+      "Offload this bounded task to a local model."
+    ]
+  }
+}

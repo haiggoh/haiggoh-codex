@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Hygiene"
+  short_description: "Keep agent work transparent and measured."
+  default_prompt: "Use $agent-hygiene to plan this change safely."

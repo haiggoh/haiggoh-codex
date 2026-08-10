@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Offload"
+  short_description: "Delegate bounded work to local models safely."
+  default_prompt: "Use $local-offload to delegate this bounded task locally."
